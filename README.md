@@ -35,3 +35,11 @@ The API key is read only from the environment and must never be committed.
 ## Design notes
 
 The booking report is paginated and may be stale, so the runner loads every page at startup, applies booking events incrementally, and treats live room state as authoritative. This also prevents duplicate moves when an old API accepts a request but returns a timeout.
+
+## Evaluation and copyright
+
+This repository is provided publicly solely for recruitment and technical-evaluation purposes.
+
+Copyright © 2026 Abhinav Sharma. All rights reserved. No commercial use, copying, modification, redistribution, or sublicensing is permitted without prior written permission from the copyright holder.
+
+No open-source license is granted. Public availability of the source code does not place it in the public domain.
